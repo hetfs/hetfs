@@ -72,10 +72,10 @@ The goal is to build useful technology with a focus on sustainability, accessibi
 
 Explore selected projects covering developer infrastructure, automation, systems tooling, and software engineering.
 
-- 🖥️ **[Best OS for Developers](./docs/OS.md)**
-- 🧩 **[Best Tech Stack](./Tech-Stack.md)**
-- 🛠️ **[Best Tooling](./Best-Tools.md)**
-- 🚀 **[Explore Featured Projects](./docs/Featured-Projects.md)**
+- 🖥️ **[Best OS for Developers](./docs/operating-systems.md)**
+- 🧩 **[Best Tech Stack](./docs/technology-stack.md)**
+- 🛠️ **[Best Tooling](./docs/best-tools.md)**
+- 🚀 **[Explore Featured Projects](./docs/featured-projects.md)**
 
 ## Technical Expertise
 
