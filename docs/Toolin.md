@@ -35,7 +35,7 @@ Blazing fast
 
 ---
 
-🖥️ WezTerm — Modern Terminal Experience
+🖥️ WezTer Modern Terminal Experience
 
 GitHub: https://github.com/wez/wezterm
 
@@ -55,7 +55,7 @@ Powerful keybindings + splits
 
 🔍 Navigation & Search (Where the magic happens)
 
-⚡ FZF — Instant Fuzzy Finding
+⚡ FZF Instant Fuzzy Finding
 
 GitHub: https://github.com/junegunn/fzf
 
@@ -69,7 +69,7 @@ Works everywhere (shell, editor, scripts)
 
 ---
 
-🔎 ripgrep (rg) — Lightning Fast Search
+🔎 ripgrep (rg) Lightning Fast Search
 
 GitHub: https://github.com/BurntSushi/ripgrep
 
@@ -85,7 +85,7 @@ Built for developers
 
 ---
 
-📁 Yazi — Modern File Manager
+📁 Yazi Modern File Manager
 
 GitHub: https://github.com/sxyazi/yazi
 
@@ -101,7 +101,7 @@ Clean interface
 
 ---
 
-🚀 Zoxide — Smarter cd
+🚀 Zoxide Smarter cd
 
 GitHub: https://github.com/ajeetdsouza/zoxide
 
@@ -117,7 +117,7 @@ Jump to directories instantly
 
 ⚙️ Automation & Version Control
 
-⚙️ Ansible — Automate Everything
+⚙️ Ansible Automate Everything
 
 GitHub: https://github.com/ansible/ansible
 
@@ -133,7 +133,7 @@ Cross-platform automation
 
 ---
 
-🔁 Git & GitHub — Code with Confidence
+🔁 Git & GitHub Code with Confidence
 
 GitHub: https://github.com/git/git
 
@@ -149,7 +149,7 @@ Roll back anytime
 
 ---
 
-📝 Markdown — Simple, Powerful Writing
+📝 Markdown Simple, Powerful Writing
 
 Guide: https://www.markdownguide.org
 
@@ -199,3 +199,4 @@ Scales with them
 ---
 
 🔥 What tools are in your daily workflow? Drop them below 👇
+
