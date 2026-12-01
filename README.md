@@ -1,12 +1,24 @@
-<div align="center">
+ <div align="center">
 
-![Banner](https://cdn.buymeacoffee.com/uploads/cover_images/2023/12/wKEQng04UVaXx8eSI6T1L20zZgIkLfLsIUuQerTu.png)
+  <a href="https://github.com/hetfs">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0F766E&height=180&section=header&text=HETFS&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Technology%20With%20Purpose&descAlignY=60&descSize=16" alt="HETFS — Technology With Purpose" />
+  </a>
 
-[![HETFS LTD](https://img.shields.io/badge/HETFS-Health%20Education%20Technology%20Farming%20Startups-8A2BE2?style=for-the-badge\&logo=githubsponsors\&logoColor=white)](https://github.com/hetfs)
+  <h1>Fredaws Lomdo</h1>
+  <h3><code>GENIE</code> · DevOps Engineer · Platform Engineer · Infrastructure Automation Specialist</h3>
 
-# Fredaws Lomdo AKA `GENIE`
+  <p>
+    <strong>Building reliable systems through automation, thoughtful architecture, and engineering discipline.</strong>
+  </p>
 
-### DevOps Engineer • Platform Engineer • Infrastructure Automation Specialist
+  <p>
+    <a href="https://github.com/hetfs">
+      <img src="https://img.shields.io/badge/HETFS-Organization-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="HETFS GitHub organization" />
+    </a>
+    <a href="https://github.com/hetfs/nvim-config">
+      <img src="https://img.shields.io/badge/Neovim-Native--First-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim configuration project" />
+    </a>
+  </p>
 
 </div>
 
@@ -14,112 +26,160 @@
 
 ## Professional Summary
 
-DevOps and Platform Engineer specializing in automation, reproducible infrastructure, and cross-platform developer tooling.
+I am a DevOps Engineer, Platform Engineer, and Infrastructure Automation Specialist focused on building dependable infrastructure, reproducible development environments, and maintainable engineering workflows.
 
-I design and maintain scalable systems that improve deployment speed, operational reliability, and developer productivity. My work connects infrastructure, tooling, and documentation to help engineering teams ship secure and maintainable systems.
+My work combines systems engineering, automation, cross-platform tooling, and developer experience. I aim to reduce operational friction by replacing repetitive manual processes with documented, reusable, and predictable solutions.
 
-Based in West Africa, I collaborate with distributed teams and build solutions aligned with global engineering standards.
+I value engineering practices that make systems easier to understand, operate, extend, and maintain.
 
----
+## Engineering Impact
 
-## Measurable Impact
+My work focuses on practical improvements to engineering operations:
 
-* Reduced environment provisioning time by up to **70%** through automation-first Infrastructure as Code workflows
-* Improved deployment reliability by implementing reproducible CI-compatible bootstrap systems
-* Standardized cross-platform configurations across Windows, Linux, and macOS, reducing configuration drift and onboarding friction
-* Designed modular automation frameworks that improved maintainability and reduced manual intervention
-* Built secure remote management workflows that strengthened system hardening and compliance readiness
-* Established documentation-driven engineering practices that improved onboarding speed and reduced knowledge silos
+- **Environment provisioning:** Designed automation intended to reduce setup time by up to 70%.
+- **Operational consistency:** Standardized development environments and workflows across supported platforms.
+- **Infrastructure automation:** Built reusable scripts and tooling to reduce repetitive operational work.
+- **Developer productivity:** Improved workflows through terminal tooling, editor automation, and integrated development environments.
+- **Maintainability:** Emphasized modular architecture, clear documentation, and predictable dependency management.
 
----
+*Quantitative results represent targets or project-specific outcomes only where supported by actual measurements. Add a project reference or measurement context wherever possible.*
 
 ## What I Bring to Engineering Teams
 
-* Design and implementation of Infrastructure as Code environments
-* Automation-driven provisioning across Windows, Linux, and macOS
-* Secure system configuration and hardening
-* CI/CD pipeline architecture and optimization
-* Internal developer tooling and platform enablement
-* Documentation-first engineering workflows
+| Area | Engineering Focus |
+|---|---|
+| **DevOps Engineering** | Automation, CI/CD workflows, release processes, and operational reliability |
+| **Platform Engineering** | Developer environments, reusable tooling, platform consistency, and developer experience |
+| **Infrastructure Automation** | PowerShell, Bash, Ansible, repeatable provisioning, and configuration management |
+| **Systems Engineering** | Linux, Windows, macOS, command-line environments, and cross-platform workflows |
+| **Developer Tooling** | Neovim, terminal customization, scripting, language tooling, and productivity workflows |
+| **Engineering Practices** | Modular design, documentation, dependency management, and maintainable systems |
 
-I prioritize clarity, maintainability, and long-term scalability over short-term fixes.
+## HETFS LTD — Technology With Purpose
 
----
+HETFS stands for **Health, Education, Technology, Farming, and Startups**.
 
-## HETFS LTD: Code With Purpose
+It represents a broader vision of applying technology and engineering to practical problems across industries and communities.
 
-*HETFS LTD stands for*:
-**Health • Education • Technology • Farming • Startups**
+Our areas of interest include:
 
-We build technology that empowers communities while maintaining enterprise-grade engineering standards.
+- **Health:** Technology-enabled solutions that improve access, efficiency, and service delivery.
+- **Education:** Tools and systems that support learning, technical development, and knowledge sharing.
+- **Technology:** Reusable software, infrastructure, and automation solutions.
+- **Farming:** Practical agro-tech ideas that support farmers and sustainable agricultural operations.
+- **Startups:** Scalable, maintainable technology foundations for emerging businesses.
 
-### Strategic Outcomes
+The goal is to build useful technology with a focus on sustainability, accessibility, and long-term value.
 
-* Developed agro-tech solutions supporting data-informed decision-making for local farmers
-* Created reusable automation and tooling frameworks for startup environments
-* Promoted sustainable infrastructure design for emerging-market technology ecosystems
+## Featured Projects
 
-Explore featured initiatives:
-👉 [featured-projects.md](./docs/featured-projects.md)
+Explore selected projects covering developer infrastructure, automation, systems tooling, and software engineering.
 
----
+**[Explore Featured Projects →](./docs/featured-projects.md)**
+
+You can also explore the repositories in the [HETFS GitHub organization](https://github.com/hetfs).
 
 ## Technical Expertise
 
 <details>
-  <summary>Tech Stack</summary>
-  
+<summary><strong>Explore Technologies and Tools</strong></summary>
+
 ### Programming Languages
 
-[![C](https://img.shields.io/badge/C-A8B9CC?style=flat\&logo=c\&logoColor=white)](https://en.cppreference.com/w/c)
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" alt="Lua" />
+</p>
 
-[![C++](https://img.shields.io/badge/C++-00599C?style=flat\&logo=c%2B%2B\&logoColor=white)](https://isocpp.org/)
+### Scripting and Automation
 
-[![Rust](https://img.shields.io/badge/Rust-000000?style=flat\&logo=rust\&logoColor=white)](https://www.rust-lang.org/)
+<p>
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible" />
+</p>
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)](https://www.python.org/)
-[![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat\&logo=lua\&logoColor=white)](https://www.lua.org/)
+### Web Technologies and Markup
 
-### Scripting
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
 
-[![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat\&logo=powershell\&logoColor=white)](https://learn.microsoft.com/powershell/)
-[![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat\&logo=gnu-bash\&logoColor=white)](https://www.gnu.org/software/bash/)
+### Operating Systems and Platforms
 
-### Web and Markup
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+  <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS" />
+</p>
 
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat\&logo=html5\&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat\&logo=css3\&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat\&logo=javascript\&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+### Terminal and Shell Environments
 
-### Platforms
+<p>
+  <img src="https://img.shields.io/badge/WezTerm-4E49EE?style=flat-square&logo=wezterm&logoColor=white" alt="WezTerm" />
+  <img src="https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white" alt="Neovim" />
+  <img src="https://img.shields.io/badge/fzf-111111?style=flat-square&logo=github&logoColor=white" alt="fzf" />
+</p>
 
-[![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat\&logo=windows\&logoColor=white)](https://www.microsoft.com/windows)
-[![macOS](https://img.shields.io/badge/macOS-000000?style=flat\&logo=apple\&logoColor=white)](https://www.apple.com/macos/)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat\&logo=linux\&logoColor=black)](https://www.linux.org/)
+### Infrastructure and Containers
 
-### Terminal
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible" />
+</p>
 
-[![WezTerm](https://img.shields.io/badge/WezTerm-4B32C3?style=flat\&logo=wezterm\&logoColor=white)](https://wezterm.org/)
-[![kitty](https://img.shields.io/badge/kitty-6A4C9C?style=flat\&logo=terminal\&logoColor=white)](https://sw.kovidgoyal.net/kitty/)
+### Editors and Development Environments
 
-### Tooling
+<p>
+  <img src="https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white" alt="Neovim" />
+  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+</p>
 
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat\&logo=docker\&logoColor=white)](https://www.docker.com/)
-[![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)](https://www.ansible.com/)
+### Build Systems
 
-### Editors and IDEs
-
-[![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat\&logo=neovim\&logoColor=white)](https://neovim.io/)
-
-[![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat\&logo=visual-studio-code\&logoColor=white)](https://code.visualstudio.com/)
-
-## 🏗 Build Systems
-
-CMake Cross-platform build configuration for native C/C++ projects
-
-Meson Modern, fast, and minimal build system for native development
+<p>
+  <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake" />
+  <img src="https://img.shields.io/badge/Meson-0078D4?style=flat-square&logo=meson&logoColor=white" alt="Meson" />
+</p>
 
 </details>
+
+## Engineering Philosophy
+
+I believe good engineering is not about using the most tools. It is about choosing the right tools, understanding their trade-offs, and composing them into dependable systems.
+
+My approach is guided by a few principles:
+
+- **Simplicity:** Prefer straightforward solutions over unnecessary complexity.
+- **Automation:** Make repeatable work predictable and reduce avoidable manual effort.
+- **Modularity:** Build components that can evolve independently and work together.
+- **Portability:** Consider platform differences without sacrificing a consistent experience.
+- **Native capabilities:** Use existing platform features before introducing additional dependencies.
+- **Documentation:** Make systems understandable to the people who maintain and operate them.
+- **Sustainability:** Optimize for long-term usefulness rather than short-term convenience.
+
+> **Minimum installation. Compose the rest.**
+
+## Connect and Build
+
+I am interested in meaningful engineering challenges involving DevOps, platform engineering, infrastructure automation, developer tooling, and practical technology solutions.
+
+Explore my repositories, follow my work, and connect through GitHub.
+
+<div align="center">
+
+  <a href="https://github.com/hetfs">
+    <img src="https://img.shields.io/badge/Explore%20HETFS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore HETFS on GitHub" />
+  </a>
+
+  <p><sub>Building useful technology. Automating the repetitive. Engineering for the long term.</sub></p>
+
+</div>
 
 ---
 
