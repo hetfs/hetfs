@@ -12,9 +12,6 @@
   </p>
 
   <p>
-    <a href="https://github.com/hetfs">
-      <img src="https://img.shields.io/badge/HETFS-Organization-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="HETFS GitHub organization" />
-    </a>
     <a href="https://github.com/hetfs/nvim-config">
       <img src="https://img.shields.io/badge/Neovim-Native--First-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim configuration project" />
     </a>
@@ -55,7 +52,7 @@ My work focuses on practical improvements to engineering operations:
 | **Developer Tooling** | Neovim, terminal customization, scripting, language tooling, and productivity workflows |
 | **Engineering Practices** | Modular design, documentation, dependency management, and maintainable systems |
 
-## HETFS LTD — Technology With Purpose
+## HETFS LTD Technology With Purpose
 
 HETFS stands for **Health, Education, Technology, Farming, and Startups**.
 
@@ -76,8 +73,6 @@ The goal is to build useful technology with a focus on sustainability, accessibi
 Explore selected projects covering developer infrastructure, automation, systems tooling, and software engineering.
 
 **[Explore Featured Projects →](./docs/featured-projects.md)**
-
-You can also explore the repositories in the [HETFS GitHub organization](https://github.com/hetfs).
 
 ## Technical Expertise
 
@@ -165,6 +160,8 @@ My approach is guided by a few principles:
 
 > **Minimum installation. Compose the rest.**
 
+---
+
 ## Connect and Build
 
 I am interested in meaningful engineering challenges involving DevOps, platform engineering, infrastructure automation, developer tooling, and practical technology solutions.
@@ -172,10 +169,6 @@ I am interested in meaningful engineering challenges involving DevOps, platform 
 Explore my repositories, follow my work, and connect through GitHub.
 
 <div align="center">
-
-  <a href="https://github.com/hetfs">
-    <img src="https://img.shields.io/badge/Explore%20HETFS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore HETFS on GitHub" />
-  </a>
 
   <p><sub>Building useful technology. Automating the repetitive. Engineering for the long term.</sub></p>
 
@@ -212,8 +205,6 @@ Explore my repositories, follow my work, and connect through GitHub.
 See [LICENSE](LICENSE).
 
 ---
-
-## ⭐ Star History
 
 <a href="https://star-history.com/#hetfs/hetfs&amp;Date">
   <picture>
