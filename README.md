@@ -123,24 +123,51 @@ Meson Modern, fast, and minimal build system for native development
 
 ---
 
-## ☕ Support My Work
+## ☕ Support my projects
+
+<h3 align="center">Tech is a tool. Real innovation comes from how we use it to empower others</h3>
 
 <div align="center">
 
-## Tech is a tool. Real innovation comes from how we use it to empower others
+<a href="https://www.buymeacoffee.com/hetfs01f">
+  <img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support my work on Buy Me a Coffee" />
+</a>
 
-[![Support: Buy Me a Coffee](https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge\&logo=buymeacoffee\&logoColor=black)](https://www.buymeacoffee.com/hetfs01f)
-
-[![Facebook](https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/facebook/default.svg)](https://m.facebook.com/profile.php?id=100090714730738)
-[![Telegram](https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg)](https://t.me/+h941uu74P6I0NDY0)
-[![LinkedIn](https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg)](https://linkedin.com)
-[![X](https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg)](https://x.com/hetf01)
-[![YouTube](https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg)](https://youtube.com/@mastercli)
+<p>
+  <a href="https://m.facebook.com/profile.php?id=100090714730738">
+    <img src="https://img.shields.io/badge/Facebook-0866FF?style=flat&amp;logo=facebook&amp;logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://x.com/hetf01">
+    <img src="https://img.shields.io/badge/X-000000?style=flat&amp;logo=x&amp;logoColor=white" alt="X" />
+  </a>
+  <a href="https://youtube.com/@hetfs01">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=flat&amp;logo=youtube&amp;logoColor=white" alt="YouTube" />
+  </a>
+</p>
 
 </div>
 
 ---
 
+See [LICENSE](LICENSE).
+
+---
+
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=hetfs/hetfs\&type=date\&legend=top-left)](https://star-history.com/#hetfs/hetfs&Date)
+<a href="https://star-history.com/#hetfs/hetfs&amp;Date">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://api.star-history.com/svg?repos=hetfs/hetfs&amp;type=date&amp;theme=dark&amp;legend=top-left"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://api.star-history.com/svg?repos=hetfs/hetfs&amp;type=date&amp;legend=top-left"
+    />
+    <img
+      src="https://api.star-history.com/svg?repos=hetfs/hetfs&amp;type=date&amp;legend=top-left"
+      alt="Star History Chart for hetfs/hetfs"
+    />
+  </picture>
+</a>
