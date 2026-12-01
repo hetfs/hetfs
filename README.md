@@ -74,7 +74,7 @@ Explore selected projects covering developer infrastructure, automation, systems
 
 - 🖥️ **[Best OS for Developers](./docs/operating-systems.md)**
 - 🧩 **[Best Tech Stack](./docs/technology-stack.md)**
-- 🛠️ **[Best Tooling](./docs/best-tools.md)**
+- 🛠️ **[Best Tooling](./docs/best-tooling.md)**
 - 🚀 **[Explore Featured Projects](./docs/featured-projects.md)**
 
 ## Technical Expertise
