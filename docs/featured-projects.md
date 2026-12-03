@@ -1,4 +1,4 @@
-# ⭐ Featured Projects
+## ⭐ Featured Projects
 
 A selection of projects focused on developer tooling, automation, configuration, and programming education.
 
@@ -10,5 +10,4 @@ A selection of projects focused on developer tooling, automation, configuration,
 | [Neovim](https://github.com/hetfs/Neovim) | A developer-oriented guide to Neovim, Lua configuration, and modern editor workflows. |
 | [wezterm](https://github.com/hetfs/wezterm) | Modular, cross-platform WezTerm configuration with modal keybindings and intelligent pane management. |
 | [Pythonista](https://github.com/hetfs/Pythonista) | Structured Python programming course with practical exercises, projects, and progressive learning resources. |
-| [powershell-profile](https://github.com/hetfs/powershell-profile) | Customized PowerShell profile and shell environment for an enhanced command-line workflow. |
-
+| [pwsh-config](https://github.com/hetfs/pwsh-config) | Modular PowerShell profile and shell environment with automated setup, customizable configuration, and an enhanced command-line workflow. |
