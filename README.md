@@ -6,7 +6,11 @@
 
   # Fredaws Lomdo
 
-  ### GENIE · DevOps Engineer · Platform Engineer · Systems Engineer · Infrastructure Automation Specialist
+## A.K. A GENIE 
+### Systems Engineer
+Platform Engineer. 
+DevOps Engineer. 
+Infrastructure Automation Specialist.
 
   <p><em>Building reliable systems through automation, thoughtful architecture, and engineering discipline.</em></p>
 
@@ -255,12 +259,6 @@ I welcome opportunities to collaborate on meaningful engineering challenges invo
 Explore my repositories, follow my work, and connect through GitHub.
 
 <div align="center">
-
-<a href="https://github.com/hetfs">
-  <img src="https://img.shields.io/badge/GitHub-hetfs-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub — hetfs" />
-</a>
-
-<br/><br/>
 
 <em>Building useful technology. Automating the repetitive. Engineering for the long term.</em>
 
