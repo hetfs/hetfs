@@ -35,10 +35,10 @@ Infrastructure Automation Specialist.
 - [🌍 Technology With Purpose](#-technology-with-purpose)
 - [🗂️ Featured Projects](#%EF%B8%8F-featured-projects)
 - [🧰 Technical Expertise](#-technical-expertise)
--  [📈 GitHub Metrics](#-github-metrics)
 - [🧠 Engineering Philosophy](#-engineering-philosophy)
 - [🤝 Connect and Build](#-connect-and-build)
 - [☕ Support My Projects](#-support-my-projects)
+- [📈 GitHub Metrics](#-github-metrics)
 
 ---
 
