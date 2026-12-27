@@ -6,7 +6,7 @@
 
   # Fredaws Lomdo
 
-  ### GENIE · DevOps Engineer · Platform Engineer · Infrastructure Automation Specialist
+  ### GENIE · DevOps Engineer · Platform Engineer · Systems Engineer · Infrastructure Automation Specialist
 
   <p><em>Building reliable systems through automation, thoughtful architecture, and engineering discipline.</em></p>
 
@@ -15,6 +15,7 @@
       <img src="https://img.shields.io/badge/Neovim-Native--First-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim Native-First" />
     </a>
     <img src="https://img.shields.io/badge/Focus-Infrastructure%20Automation-1D4ED8?style=for-the-badge" alt="Infrastructure Automation" />
+    <img src="https://img.shields.io/badge/Role-Systems%20Engineer-0F766E?style=for-the-badge" alt="Systems Engineer" />
     <img src="https://img.shields.io/badge/Approach-Modular%20%26%20Documented-0F766E?style=for-the-badge" alt="Modular and Documented Engineering" />
   </p>
 
@@ -38,7 +39,7 @@
 
 ## 🧭 Professional Summary
 
-I am a **DevOps Engineer**, **Platform Engineer**, and **Infrastructure Automation Specialist** focused on designing and building dependable infrastructure, reproducible development environments, and maintainable engineering workflows.
+I am a **DevOps Engineer**, **Platform Engineer**, **Systems Engineer**, and **Infrastructure Automation Specialist** focused on designing and building dependable infrastructure, reproducible development environments, and maintainable engineering workflows.
 
 My engineering interests span systems engineering, infrastructure automation, cross-platform tooling, and developer experience. I focus on reducing operational complexity by transforming repetitive manual processes into documented, reusable, and predictable solutions.
 
@@ -236,7 +237,7 @@ My engineering approach is guided by the following principles:
 
 I welcome opportunities to collaborate on meaningful engineering challenges involving:
 
-- **DevOps** and **platform engineering**.
+- **DevOps**, **platform engineering**, and **systems engineering**.
 - **Infrastructure automation** and **configuration management**.
 - **Developer tooling** and **productivity**.
 - **Cross-platform systems engineering**.
