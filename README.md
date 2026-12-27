@@ -270,6 +270,18 @@ Your support helps encourage continued development, experimentation, and the cre
 
 <br/><br/>
 
+### 📱 Mobile Money
+
+**Account name:** Fredaws Lomdo 
+
+| Country | Provider | Number |
+|:---|:---|:---|
+| 🇬🇭 Ghana | MTN MoMo | `+233 24 417 6190` |
+| 🇹🇬 Togo | Moov Money | `+228 99 00 74 41` |
+
+> Confirm that the recipient name matches before you send. Never share your PIN or verification codes.
+
+
 <a href="https://m.facebook.com/profile.php?id=100090714730738">
   <img src="https://img.shields.io/badge/Facebook-0866FF?style=flat&logo=facebook&logoColor=white" alt="Facebook" />
 </a>
