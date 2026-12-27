@@ -29,15 +29,15 @@ Infrastructure Automation Specialist.
 
 ## 📑 Table of Contents
 
-- [Professional Summary](#-professional-summary)
-- [Engineering Impact](#-engineering-impact)
-- [What I Bring to Engineering Teams](#-what-i-bring-to-engineering-teams)
-- [Technology With Purpose](#-technology-with-purpose)
-- [Featured Projects](#-featured-projects)
-- [Technical Expertise](#-technical-expertise)
-- [Engineering Philosophy](#-engineering-philosophy)
-- [Connect and Build](#-connect-and-build)
-- [Support My Projects](#-support-my-projects)
+- [🧭 Professional Summary](#-professional-summary)
+- [📊 Engineering Impact](#-engineering-impact)
+- [🎯 What I Bring to Engineering Teams](#-what-i-bring-to-engineering-teams)
+- [🌍 Technology With Purpose](#-technology-with-purpose)
+- [🗂️ Featured Projects](#%EF%B8%8F-featured-projects)
+- [🧰 Technical Expertise](#-technical-expertise)
+- [🧠 Engineering Philosophy](#-engineering-philosophy)
+- [🤝 Connect and Build](#-connect-and-build)
+- [☕ Support My Projects](#-support-my-projects)
 
 ---
 
