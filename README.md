@@ -115,14 +115,14 @@ The mission is to create practical solutions that promote **sustainability**, **
 
 ## 🗂️ Featured Projects
 
-Selected resources and projects covering operating systems, technology choices, developer tooling, infrastructure, and software engineering. Every entry below is linked — each guide opens from this repository, and each project opens its own repository.
+Guides and projects covering operating systems, technology choices, developer tooling and software engineering.
 
 | Resource | Description | Open |
 |:---|:---|:---|
-| 🖥️ **Best OS for Developers** | Operating system choices and their suitability for engineering workflows. | [Read the guide](./docs/operating-systems.md) |
-| 🧩 **Best Tech Stack** | Technology stack recommendations and engineering considerations. | [Read the guide](./docs/technology-stack.md) |
-| 🛠️ **Best Tooling** | Tools that support productive and maintainable development environments. | [Read the guide](./docs/best-tooling.md) |
-| 🚀 **Featured Projects** | Selected projects, engineering initiatives, and development work. | [Browse projects](./docs/featured-projects.md) |
+| 🖥️ **Best OS for Developers** | Operating system choices for engineering workflows. | [Read the guide](https://github.com/hetfs/hetfs/blob/main/docs/operating-systems.md) |
+| 🧩 **Best Tech Stack** | Technology stack recommendations and engineering considerations. | [Read the guide](https://github.com/hetfs/hetfs/blob/main/docs/technology-stack.md) |
+| 🛠️ **Best Tooling** | Tools for productive, maintainable development environments. | [Read the guide](https://github.com/hetfs/hetfs/blob/main/docs/best-tooling.md) |
+| 🚀 **Featured Projects** | Selected projects and engineering initiatives. | [Browse projects](https://github.com/hetfs/hetfs/blob/main/docs/featured-projects.md) |
 
 ---
 
