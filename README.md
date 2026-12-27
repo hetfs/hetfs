@@ -1,4 +1,4 @@
-<div align="center">
+ko<div align="center">
 
   <a href="https://github.com/hetfs">
     <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0F766E&height=200&section=header&text=HETFS&fontSize=62&fontColor=FFFFFF&fontAlignY=36&desc=Technology%20With%20Purpose&descAlignY=58&descSize=17" alt="HETFS — Technology With Purpose" width="100%" />
@@ -35,6 +35,7 @@ Infrastructure Automation Specialist.
 - [🌍 Technology With Purpose](#-technology-with-purpose)
 - [🗂️ Featured Projects](#%EF%B8%8F-featured-projects)
 - [🧰 Technical Expertise](#-technical-expertise)
+-  [📈 GitHub Metrics](#-github-metrics)
 - [🧠 Engineering Philosophy](#-engineering-philosophy)
 - [🤝 Connect and Build](#-connect-and-build)
 - [☕ Support My Projects](#-support-my-projects)
@@ -287,6 +288,12 @@ Your support helps encourage continued development, experimentation, and the cre
 
 ## Tech is a tool. Real innovation comes from how we use it to empower others.
 
-See [LICENSE](./LICENSE).
+---
+
+## 📈 GitHub Metrics
+
+<div align="center">
+
+![GitHub metrics for hetfs](./metrics.svg)
 
 </div>
