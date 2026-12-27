@@ -1,202 +1,42 @@
-🧰 Why These Are My Favorite Developer Tools
+# 🧰 The Developer Tools I Rely On Daily
 
-Every developer has tools they use…
-But these are the tools I rely on daily.
+I don't use these because they're popular. I use them because they make me faster, more precise and more focused.
 
-Not because they’re popular—but because they make me:
+## ⚡ Editing and Terminal
 
-⚡ Faster
+**[Neovim](https://github.com/neovim/neovim): speed and control**
+Keyboard-driven, fast and deeply customizable. It adapts to the way I work.
 
-🎯 More precise
+**[WezTerm](https://github.com/wezterm/wezterm): a terminal workspace**
+GPU-accelerated and cross-platform, with tabs, splits and configurable keybindings.
 
-🧠 More focused
+## 🔍 Navigation and Search
 
+**[fzf](https://github.com/junegunn/fzf): fuzzy finding**
+Finds files, commands and history in the shell, editor and scripts.
 
+**[ripgrep](https://github.com/BurntSushi/ripgrep): fast code search**
+Searches whole codebases quickly and respects `.gitignore` by default.
 
----
+**[Yazi](https://github.com/sxyazi/yazi): terminal file manager**
+Fast navigation and file management without leaving the terminal.
 
-⚡ Core Editing & Terminal Power
+**[zoxide](https://github.com/ajeetdsouza/zoxide): a smarter `cd`**
+Learns where I go, so I can jump there without typing long paths.
 
-🧠 Neovim — Speed + Control
+## ⚙️ Automation and Version Control
 
-GitHub: https://github.com/neovim/neovim
+**[Ansible](https://github.com/ansible/ansible): repeatable setup**
+Turns environment setup into version-controlled playbooks. If I do it twice, I automate it.
 
-Neovim is not just an editor—it’s a coding engine.
+**[Git](https://github.com/git/git) and [GitHub](https://github.com): history and collaboration**
+Git tracks changes and lets me undo mistakes. GitHub is where I share and review work.
 
-Fully keyboard-driven
+**[Markdown](https://www.markdownguide.org): portable writing**
+Clean, readable text for READMEs, documentation and notes.
 
-Highly customizable
+## 🚀 The Point
 
-Blazing fast
+Good tools form a system that reduces friction, keeps me focused and grows with my work.
 
-
-👉 It adapts to you, not the other way around
-
-
----
-
-🖥️ WezTer Modern Terminal Experience
-
-GitHub: https://github.com/wez/wezterm
-
-A terminal that actually improves your workflow.
-
-GPU-accelerated performance
-
-Cross-platform consistency
-
-Powerful keybindings + splits
-
-
-👉 It turns your terminal into a workspace, not just a window
-
-
----
-
-🔍 Navigation & Search (Where the magic happens)
-
-⚡ FZF Instant Fuzzy Finding
-
-GitHub: https://github.com/junegunn/fzf
-
-Find files, commands, history in milliseconds
-
-Works everywhere (shell, editor, scripts)
-
-
-👉 No more digging through folders
-
-
----
-
-🔎 ripgrep (rg) Lightning Fast Search
-
-GitHub: https://github.com/BurntSushi/ripgrep
-
-Search codebases instantly
-
-Smarter than traditional grep
-
-Built for developers
-
-
-👉 Find anything, anywhere—fast
-
-
----
-
-📁 Yazi Modern File Manager
-
-GitHub: https://github.com/sxyazi/yazi
-
-Terminal-based and extremely fast
-
-Smooth navigation
-
-Clean interface
-
-
-👉 File management without breaking your flow
-
-
----
-
-🚀 Zoxide Smarter cd
-
-GitHub: https://github.com/ajeetdsouza/zoxide
-
-Learns your navigation habits
-
-Jump to directories instantly
-
-
-👉 Stop typing long paths forever
-
-
----
-
-⚙️ Automation & Version Control
-
-⚙️ Ansible Automate Everything
-
-GitHub: https://github.com/ansible/ansible
-
-Reproducible environments
-
-One-command setup
-
-Cross-platform automation
-
-
-👉 If you do it twice, automate it
-
-
----
-
-🔁 Git & GitHub Code with Confidence
-
-GitHub: https://github.com/git/git
-
-Track every change
-
-Collaborate easily
-
-Roll back anytime
-
-
-👉 Your safety net for every project
-
-
----
-
-📝 Markdown Simple, Powerful Writing
-
-Guide: https://www.markdownguide.org
-
-Clean and readable
-
-Perfect for docs, READMEs, notes
-
-Works everywhere
-
-
-👉 Write once, use anywhere
-
-
----
-
-💡 Why These Tools Matter
-
-These tools don’t just help you code.
-They transform how you work.
-
-They improve:
-
-⚡ Speed
-
-🔁 Consistency
-
-🧩 Workflow clarity
-
-
-
----
-
-🚀 Final Thought
-
-Great developers don’t rely on random tools.
-
-They build a personal system that:
-
-Reduces friction
-
-Increases focus
-
-Scales with them
-
-
-
----
-
-🔥 What tools are in your daily workflow? Drop them below 👇
-
+**What's in your daily workflow?** 👇
