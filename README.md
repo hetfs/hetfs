@@ -119,19 +119,10 @@ Selected resources and projects covering operating systems, technology choices, 
 
 | Resource | Description | Open |
 |:---|:---|:---|
-| 🖥️ **Best OS for Developers** | Operating system choices and their suitability for engineering workflows. | [Read the guide →](./docs/operating-systems.md) |
-| 🧩 **Best Tech Stack** | Technology stack recommendations and engineering considerations. | [Read the guide →](./docs/technology-stack.md) |
-| 🛠️ **Best Tooling** | Tools that support productive and maintainable development environments. | [Read the guide →](./docs/best-tooling.md) |
-| 🚀 **Featured Projects** | Selected projects, engineering initiatives, and development work. | [Browse projects →](./docs/featured-projects.md) |
-
-### 🔗 Direct project links
-
-- **[nvim-config](https://github.com/hetfs/nvim-config)** — native-first Neovim configuration built around a minimal, portable, well-documented editing environment.
-- **[hetfs/hetfs](https://github.com/hetfs/hetfs)** — this profile repository: engineering guides, tooling references, and project documentation.
-- **[All repositories](https://github.com/hetfs?tab=repositories)** — the complete list of public work.
-
-> [!TIP]
-> The `./docs/...` links above resolve to files in this repository. If a document has not been created yet, either add it at the matching path or point that row at the relevant repository under [github.com/hetfs](https://github.com/hetfs?tab=repositories).
+| 🖥️ **Best OS for Developers** | Operating system choices and their suitability for engineering workflows. | [Read the guide](./docs/operating-systems.md) |
+| 🧩 **Best Tech Stack** | Technology stack recommendations and engineering considerations. | [Read the guide](./docs/technology-stack.md) |
+| 🛠️ **Best Tooling** | Tools that support productive and maintainable development environments. | [Read the guide](./docs/best-tooling.md) |
+| 🚀 **Featured Projects** | Selected projects, engineering initiatives, and development work. | [Browse projects](./docs/featured-projects.md) |
 
 ---
 
