@@ -9,5 +9,5 @@ Developer tooling, Linux infrastructure, automation, programming education and e
 | [**pwsh-config**](https://github.com/hetfs/pwsh-config) | Modular PowerShell profile with automated setup and a customizable command-line workflow. |
 | [**nvim-config**](https://github.com/hetfs/nvim-config) | Native-first, modular Neovim configuration with integrated language tooling and reproducible dependencies. |
 | [**wezterm-config**](https://github.com/hetfs/wezterm-config) | Modular, cross-platform WezTerm configuration with modal keybindings and smart pane management. |
-| **Pythonista** | Structured Python course with exercises, projects and progressive learning resources. |
+| [**Pythonista**](https://github.com/hetfs/Pythonista) | Structured Python course with exercises, projects and progressive learning resources. |
 | [**EngHub**](https://github.com/hetfs/enghub) | *In design.* An ecosystem connecting engineering education, practical skills, professional opportunities and collaboration. |
