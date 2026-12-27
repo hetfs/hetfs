@@ -4,36 +4,60 @@ I don't use these because they're popular. I use them because they make me faste
 
 ## ⚡ Editing and Terminal
 
-**[Neovim](https://github.com/neovim/neovim): speed and control**
-Keyboard-driven, fast and deeply customizable. It adapts to the way I work.
-
-**[WezTerm](https://github.com/wezterm/wezterm): a terminal workspace**
-GPU-accelerated and cross-platform, with tabs, splits and configurable keybindings.
+| Tool | Why I use it |
+|:---|:---|
+| [**Neovim**](https://github.com/neovim/neovim) | Keyboard-driven, fast and deeply customizable |
+| [**WezTerm**](https://github.com/wezterm/wezterm) | GPU-accelerated, cross-platform terminal with tabs and splits |
 
 ## 🔍 Navigation and Search
 
-**[fzf](https://github.com/junegunn/fzf): fuzzy finding**
-Finds files, commands and history in the shell, editor and scripts.
-
-**[ripgrep](https://github.com/BurntSushi/ripgrep): fast code search**
-Searches whole codebases quickly and respects `.gitignore` by default.
-
-**[Yazi](https://github.com/sxyazi/yazi): terminal file manager**
-Fast navigation and file management without leaving the terminal.
-
-**[zoxide](https://github.com/ajeetdsouza/zoxide): a smarter `cd`**
-Learns where I go, so I can jump there without typing long paths.
+| Tool | Why I use it |
+|:---|:---|
+| [**fzf**](https://github.com/junegunn/fzf) | Fuzzy finding for files, commands and history |
+| [**ripgrep**](https://github.com/BurntSushi/ripgrep) | Fast code search that respects `.gitignore` |
+| [**Yazi**](https://github.com/sxyazi/yazi) | File management without leaving the terminal |
+| [**zoxide**](https://github.com/ajeetdsouza/zoxide) | A smarter `cd` that learns where I go |
 
 ## ⚙️ Automation and Version Control
 
-**[Ansible](https://github.com/ansible/ansible): repeatable setup**
-Turns environment setup into version-controlled playbooks. If I do it twice, I automate it.
+| Tool | Why I use it |
+|:---|:---|
+| [**Ansible**](https://github.com/ansible/ansible) | Repeatable, version-controlled environment setup |
+| [**Git**](https://github.com/git/git) | Tracks changes and lets me undo mistakes |
+| [**GitHub**](https://github.com) | Where I share, review and collaborate |
 
-**[Git](https://github.com/git/git) and [GitHub](https://github.com): history and collaboration**
-Git tracks changes and lets me undo mistakes. GitHub is where I share and review work.
+> [!TIP]
+> If you set something up twice, automate it.
 
-**[Markdown](https://www.markdownguide.org): portable writing**
-Clean, readable text for READMEs, documentation and notes.
+## 📝 Technical Writing
+
+| Tool | Why I use it |
+|:---|:---|
+| [**GitHub Flavored Markdown**](https://github.github.com/gfm/) | My preferred format for READMEs, documentation and notes |
+| [**Vale**](https://github.com/vale-cli/vale) | Lints prose against a style guide, like a code linter |
+
+<details>
+<summary><strong>My Vale starting setup</strong></summary>
+
+Create `.vale.ini` in the project root:
+
+```ini
+StylesPath = .vale/styles
+MinAlertLevel = suggestion
+Packages = Google
+
+[*.md]
+BasedOnStyles = Vale, Google
+```
+
+Download the style package, then check a file:
+
+```sh
+vale sync
+vale README.md
+```
+
+</details>
 
 ## 🚀 The Point
 
