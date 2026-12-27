@@ -4,7 +4,7 @@
     <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0F766E&height=200&section=header&text=HETFS&fontSize=62&fontColor=FFFFFF&fontAlignY=36&desc=Technology%20With%20Purpose&descAlignY=58&descSize=17" alt="HETFS — Technology With Purpose" width="100%" />
   </a>
 
-  # Fredaws Lomdo
+# Fredaws Lomdo
 
 ## A.K. A GENIE 
 ### Systems Engineer
@@ -32,7 +32,7 @@ Infrastructure Automation Specialist.
 - [Professional Summary](#-professional-summary)
 - [Engineering Impact](#-engineering-impact)
 - [What I Bring to Engineering Teams](#-what-i-bring-to-engineering-teams)
-- [HETFS LTD — Technology With Purpose](#-hetfs-ltd--technology-with-purpose)
+- [Technology With Purpose](#-hetfs-ltd--technology-with-purpose)
 - [Featured Projects](#-featured-projects)
 - [Technical Expertise](#-technical-expertise)
 - [Engineering Philosophy](#-engineering-philosophy)
@@ -93,7 +93,7 @@ I approach engineering challenges from the perspective of **infrastructure relia
 
 ---
 
-## 🌍 HETFS LTD — Technology With Purpose
+## 🌍 Technology With Purpose
 
 > **HETFS** stands for **Health, Education, Technology, Farming, and Startups**.
 
@@ -272,8 +272,6 @@ Your support helps encourage continued development, experimentation, and the cre
 
 <div align="center">
 
-### Tech is a tool. Real innovation comes from how we use it to empower others.
-
 <a href="https://www.buymeacoffee.com/hetfs01f">
   <img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Support my work on Buy Me a Coffee" />
 </a>
@@ -296,30 +294,8 @@ Your support helps encourage continued development, experimentation, and the cre
 
 <div align="center">
 
+## Tech is a tool. Real innovation comes from how we use it to empower others.
+
 See [LICENSE](./LICENSE).
-
-</div>
-
----
-
-<div align="center">
-
-<a href="https://star-history.com/#hetfs/hetfs&Date">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://api.star-history.com/svg?repos=hetfs/hetfs&type=date&theme=dark&legend=top-left"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://api.star-history.com/svg?repos=hetfs/hetfs&type=date&legend=top-left"
-    />
-    <img
-      src="https://api.star-history.com/svg?repos=hetfs/hetfs&type=date&legend=top-left"
-      alt="Star History Chart for hetfs/hetfs"
-      width="100%"
-    />
-  </picture>
-</a>
 
 </div>
