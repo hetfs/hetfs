@@ -32,7 +32,7 @@ Infrastructure Automation Specialist.
 - [Professional Summary](#-professional-summary)
 - [Engineering Impact](#-engineering-impact)
 - [What I Bring to Engineering Teams](#-what-i-bring-to-engineering-teams)
-- [Technology With Purpose](#-hetfs-ltd--technology-with-purpose)
+- [Technology With Purpose](#-technology-with-purpose)
 - [Featured Projects](#-featured-projects)
 - [Technical Expertise](#-technical-expertise)
 - [Engineering Philosophy](#-engineering-philosophy)
