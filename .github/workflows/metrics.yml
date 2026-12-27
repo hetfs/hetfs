@@ -1,0 +1,62 @@
+name: Profile metrics
+
+on:
+  schedule:
+    - cron: "0 3 * * *"        # Daily at UTC 03:00 (off-peak)
+  workflow_dispatch:             # Manual trigger for first run / re-runs
+  push:
+    branches: [main]
+
+permissions:
+  contents: write                # Required — the Action commits metrics.svg
+
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: true
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      # Pin to a specific tag for supply-chain hygiene.
+      # Check https://github.com/lowlighter/metrics/releases for the latest.
+      - uses: lowlighter/metrics@v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: hetfs
+          filename: metrics.svg
+          template: classic
+          base: ""               # No header block — the README hero already covers identity
+          config_timezone: UTC
+
+          # ── Commit calendar ──────────────────────────────────────────
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+
+          # ── Language activity ────────────────────────────────────────
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_threshold: 0%
+          plugin_languages_other: yes
+
+          # ── Contribution habits ──────────────────────────────────────
+          plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_days: 14
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+          plugin_habits_charts_type: classic
+
+          # ── Follow-up ────────────────────────────────────────────────
+          plugin_followup: yes
+          plugin_followup_sections: repositories
+
+          # ── Stargazers ───────────────────────────────────────────────
+          plugin_stargazers: yes
+          plugin_stargazers_charts: yes
+          plugin_stargazers_charts_type: classic
+
+          # ── Lines of code ────────────────────────────────────────────
+          plugin_lines: yes
+          plugin_lines_history_limit: 1
+          plugin_lines_sections: base,repositories
