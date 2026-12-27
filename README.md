@@ -12,11 +12,11 @@
 
   <p>
     <a href="https://github.com/hetfs/nvim-config">
-      <img src="https://img.shields.io/badge/Neovim-Native--First-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim Native-First" />
+      <img src="https://img.shields.io/badge/Neovim-%20Native--First%20-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim Native-First" />
     </a>
-    <img src="https://img.shields.io/badge/Focus-Infrastructure%20Automation-1D4ED8?style=for-the-badge" alt="Infrastructure Automation" />
     <img src="https://img.shields.io/badge/Role-Systems%20Engineer-0F766E?style=for-the-badge" alt="Systems Engineer" />
-    <img src="https://img.shields.io/badge/Approach-Modular%20%26%20Documented-0F766E?style=for-the-badge" alt="Modular and Documented Engineering" />
+    <img src="https://img.shields.io/badge/Focus-Infrastructure%20-1D4ED8?style=for-the-badge" alt="Infrastructure Focus" />
+    <img src="https://img.shields.io/badge/Approach-Modular%20Docs-0F766E?style=for-the-badge" alt="Modular and Documented" />
   </p>
 
 </div>
@@ -111,14 +111,23 @@ The mission is to create practical solutions that promote **sustainability**, **
 
 ## 🗂️ Featured Projects
 
-Explore selected resources and projects covering operating systems, technology choices, developer tooling, infrastructure, and software engineering.
+Selected resources and projects covering operating systems, technology choices, developer tooling, infrastructure, and software engineering. Every entry below is linked — each guide opens from this repository, and each project opens its own repository.
 
-| Resource | Description |
-|:---|:---|
-| [🖥️ Best OS for Developers](./docs/operating-systems.md) | Explore operating system choices and their suitability for engineering workflows. |
-| [🧩 Best Tech Stack](./docs/technology-stack.md) | Explore technology stack recommendations and engineering considerations. |
-| [🛠️ Best Tooling](./docs/best-tooling.md) | Discover tools that support productive and maintainable development environments. |
-| [🚀 Featured Projects](./docs/featured-projects.md) | Explore selected projects, engineering initiatives, and development work. |
+| Resource | Description | Open |
+|:---|:---|:---|
+| 🖥️ **Best OS for Developers** | Operating system choices and their suitability for engineering workflows. | [Read the guide →](./docs/operating-systems.md) |
+| 🧩 **Best Tech Stack** | Technology stack recommendations and engineering considerations. | [Read the guide →](./docs/technology-stack.md) |
+| 🛠️ **Best Tooling** | Tools that support productive and maintainable development environments. | [Read the guide →](./docs/best-tooling.md) |
+| 🚀 **Featured Projects** | Selected projects, engineering initiatives, and development work. | [Browse projects →](./docs/featured-projects.md) |
+
+### 🔗 Direct project links
+
+- **[nvim-config](https://github.com/hetfs/nvim-config)** — native-first Neovim configuration built around a minimal, portable, well-documented editing environment.
+- **[hetfs/hetfs](https://github.com/hetfs/hetfs)** — this profile repository: engineering guides, tooling references, and project documentation.
+- **[All repositories](https://github.com/hetfs?tab=repositories)** — the complete list of public work.
+
+> [!TIP]
+> The `./docs/...` links above resolve to files in this repository. If a document has not been created yet, either add it at the matching path or point that row at the relevant repository under [github.com/hetfs](https://github.com/hetfs?tab=repositories).
 
 ---
 
